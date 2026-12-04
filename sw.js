@@ -1,5 +1,5 @@
 // Min-Max Lift Log offline cache. Bump VERSION when you upload a new index.html.
-const VERSION = 'minmax-v2.0';
+const VERSION = 'minmax-v3.0';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
